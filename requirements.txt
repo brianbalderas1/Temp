@@ -1,0 +1,21 @@
+# Loan Calculator Project Requirements
+
+## Java Version
+Java 17 or higher
+
+## Dependencies
+None - this is a pure Java project with only standard library imports (java.util.Date, java.util.Scanner)
+
+## Build
+```
+javac groupproject2025/*.java
+```
+
+## Run
+```
+java -cp . groupproject2025.TestLoanClassTemplate
+```
+
+## Project Structure
+- `LoanTemplate.java` - Main loan calculation class with monthly/total payment and interest calculations
+- `TestLoanClassTemplate.java` - Test driver with support for extra payment scenarios
